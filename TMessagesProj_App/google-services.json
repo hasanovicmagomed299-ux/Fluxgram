@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:753847399490:android:0e9bf4448b16f85a78a9db",
+        "mobilesdk_app_id": "1:753847399490:android:e5489afd55b1514978a9db",
         "android_client_info": {
-          "package_name": "com.yourname.fluxgram"
+          "package_name": "com.yourname.fluxxgram"
         }
       },
       "oauth_client": [],
